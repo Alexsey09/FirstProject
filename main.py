@@ -27,18 +27,6 @@ def Create_Account():
     new_window.geometry("1920x1080")
     new_window.title("Главное меню")
  
-
-    # def To_Fix():
-    #     fixed = book_list.curselection()
-
-    #     if not fixed:
-    #         messagebox.showerror("Книга не выбрана!" , "Выбери книгу для закрепления!")
-    #     else:
-            
-    #         book_list.delete(fixed) 
-
-    #         book_list.insert(0,fixed)
-
     def Delete_Book():
         remove_name = book_list.curselection()
 
@@ -77,10 +65,6 @@ def Create_Account():
     button_delete  = Button(new_window , text= "Remove" , bg = "red" , fg = "white", command=Delete_Book)
     button_delete.place(x = 1040 , y = 150)
 
-        
-    # button_fix = Button(new_window , text="Fix Message" , bg = "#E3CF57", fg = "white" , command=To_Fix)
-    # button_fix.place(x = 1111,  y=120)
-
 
     new_window.mainloop()
 
@@ -106,6 +90,7 @@ enter_password.place(x = 895 , y = 210)
 
 button_create = Button(window, text = "Создать" , bg = "green" , fg = "white" , width= 13, command=Create_Account)
 button_create.place(x = 908 , y = 250 )
+
 
 
 window.mainloop()
